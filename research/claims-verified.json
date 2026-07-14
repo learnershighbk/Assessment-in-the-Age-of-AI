@@ -1,0 +1,80 @@
+[
+  {
+    "claim": "Under the Sydney policy, AI use is permitted by default for all assessments except exams and in-semester tests, unless the unit coordinator/instructor opts out — meaning the default posture for take-home work is AI-allowed rather than AI-banned.",
+    "source": "https://www.sydney.edu.au/news-opinion/news/2024/11/27/university-of-sydney-ai-assessment-policy.html",
+    "quote": "Allowed: AI use permitted by default for assessments except exams/in-semester tests, unless instructors opt out.",
+    "vote": "2-1"
+  },
+  {
+    "claim": "Students at Sydney are required to acknowledge (declare) their AI use and to demonstrate critical thinking and original work when using AI in open (Lane 2) assessments.",
+    "source": "https://www.sydney.edu.au/news-opinion/news/2024/11/27/university-of-sydney-ai-assessment-policy.html",
+    "quote": "Required: Students must apply critical thinking, produce original work, and acknowledge AI use.",
+    "vote": "3-0"
+  },
+  {
+    "claim": "Sydney's stated rationale rejects blanket AI bans as unenforceable for take-home assessment, per Pro Vice-Chancellor Adam Bridgeman: unsupervised assessment cannot reliably exclude AI, so security is concentrated in supervised (Lane 1) formats.",
+    "source": "https://www.sydney.edu.au/news-opinion/news/2024/11/27/university-of-sydney-ai-assessment-policy.html",
+    "quote": "It's no secret that any take-home assessment can be completed to a high level by AI, and it's not practical, enforceable or desirable to implement a blanket ban.",
+    "vote": "3-0"
+  },
+  {
+    "claim": "The University of Sydney's two-lane approach divides assessment into Lane 1 (secured, in-person 'assessment of learning' such as vivas, in-class tests, and exams, used to form trustworthy judgements) and Lane 2 (open/unsecured 'assessment for and as learning' at unit level where AI use is scaffolded and supported).",
+    "source": "https://educational-innovation.sydney.edu.au/teaching@sydney/frequently-asked-questions-about-the-two-lane-approach-to-assessment-in-the-age-of-ai/",
+    "quote": "\"Assessment of learning\" and \"Secured, in person\" characterize Lane 1, while \"Assessment for and as learning\" and \"'Open' / unsecured\" characterize Lane 2.",
+    "vote": "3-0"
+  },
+  {
+    "claim": "From Semester 1 2025, Sydney's university-wide default academic integrity setting flipped: generative AI moved from prohibited-unless-expressly-allowed to allowed-unless-expressly-prohibited by the coordinator, making this an institution-level (not purely instructor-discretionary) policy.",
+    "source": "https://educational-innovation.sydney.edu.au/teaching@sydney/frequently-asked-questions-about-the-two-lane-approach-to-assessment-in-the-age-of-ai/",
+    "quote": "For Semester 1, 2025, the default academic integrity setting will move from generative AI being prohibited except when expressly allowed by a coordinator to being allowed unless expressly prohibited by the coordinator.",
+    "vote": "3-0"
+  },
+  {
+    "claim": "Sydney explicitly rejects graded AI-permission scales or traffic-light systems for unsecured assessment: there is no intermediate ('amber') level, and AI use may only be restricted where restriction can be securely and reliably enforced (i.e., in supervised/secured settings).",
+    "source": "https://educational-innovation.sydney.edu.au/teaching@sydney/frequently-asked-questions-about-the-two-lane-approach-to-assessment-in-the-age-of-ai/",
+    "quote": "In the two-lane approach, there is no 'amber' traffic light and AI use can only be restricted when we can do so securely and reliably.",
+    "vote": "3-0"
+  },
+  {
+    "claim": "The two-lane model is tied to program-level assessment design: student attainment is validated in secured assessments at key progression points across the program and before graduation, rather than securing every individual unit assessment.",
+    "source": "https://educational-innovation.sydney.edu.au/teaching@sydney/frequently-asked-questions-about-the-two-lane-approach-to-assessment-in-the-age-of-ai/",
+    "quote": "students' learning attainment can be validated across their program at relevant progression points and before graduation.",
+    "vote": "3-0"
+  },
+  {
+    "claim": "The University of Sydney's two-lane approach divides assessment into Lane 1 'assessment of learning' (secured, in-person formats such as interactive oral assessments, viva voces, contemporaneous in-class assessments, tests and exams) and Lane 2 'assessment for learning' (open/unsecured assessments where AI use is scaffolded and supported).",
+    "source": "https://educational-innovation.sydney.edu.au/teaching@sydney/program-level-assessment-two-lane/",
+    "quote": "in person interactive oral assessments; viva voces; contemporaneous in-class assessments and skill development; tests and exams ... As relevant, use of AI scaffolded & supported",
+    "vote": "3-0"
+  },
+  {
+    "claim": "In the two-lane model, AI use in Lane 1 (secured) assessments 'may or may not be allowed by examiner', while Lane 2 assessments expect students to engage productively with generative AI — i.e., the AI-permission level is set per lane rather than by a blanket ban.",
+    "source": "https://educational-innovation.sydney.edu.au/teaching@sydney/program-level-assessment-two-lane/",
+    "quote": "May or may not be allowed by examiner",
+    "vote": "3-0"
+  },
+  {
+    "claim": "The two-lane approach is anchored in university-wide policy: it is referenced in Sydney's Coursework Policy and Assessment Procedures and aligned with TEQSA / Higher Education Standards Framework requirements, making it mandated rather than left to individual faculty discretion.",
+    "source": "https://educational-innovation.sydney.edu.au/teaching@sydney/program-level-assessment-two-lane/",
+    "quote": "Assessment practices must be integrated into program design (Principle 5, Coursework Policy)",
+    "vote": "2-1"
+  },
+  {
+    "claim": "Sydney's rationale for the two-lane design is that securing every assessment is infeasible, so secured (Lane 1) assessments are placed strategically at program-level progression points and before graduation to validate learning outcomes, while unit-level assessments remain open.",
+    "source": "https://educational-innovation.sydney.edu.au/teaching@sydney/program-level-assessment-two-lane/",
+    "quote": "Trying to secure all assessments in units of study is untenable from a staff and student workload point of view",
+    "vote": "3-0"
+  },
+  {
+    "claim": "Monash devolves AI-in-assessment decisions to the unit level: Chief Examiners (responsible for each unit's assessment regime) must specify where and how AI may be used in assessments, within the university-wide framing of the institutional position on responsible AI use and the Academic Integrity Policy; any restriction on AI must have an articulated pedagogical or accreditation rationale.",
+    "source": "https://www.monash.edu/learning-teaching/teachhq/Teaching-practices/artificial-intelligence/ai-and-assessment",
+    "quote": "Chief Examiners, who are responsible for the assessment regimes in units, must specify where and how AI may be used in assessments. AI use also needs to be clearly and openly acknowledged by students, in line with what has been specified by the Chief Examiner... Any restrictions placed on AI use must be for clearly articulated pedagogical or accreditation reasons and accompanied by appropriate assessment security measures.",
+    "vote": "3-0"
+  },
+  {
+    "claim": "UCL classifies GenAI use in assessment into three categories: Category 1 (GenAI tools cannot be used), Category 2 (GenAI tools can be used in an assistive role), and Category 3 (GenAI has an integral role in the assessment).",
+    "source": "https://www.ucl.ac.uk/teaching-learning/generative-ai-hub/three-categories-genai-use-assessment",
+    "quote": "Category 1: GenAI tools cannot be used... Category 2: GenAI tools can be used in an assistive role... 'Students are permitted to use GenAI tools in a limited, critical and responsible way.' ... Category 3: GenAI has an integral role... 'GenAI is used as a primary tool during the assessment process.'",
+    "vote": "2-0"
+  }
+]

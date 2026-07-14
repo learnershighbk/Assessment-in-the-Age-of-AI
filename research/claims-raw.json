@@ -1,0 +1,765 @@
+[
+  {
+    "url": "https://www.sydney.edu.au/news-opinion/news/2024/11/27/university-of-sydney-ai-assessment-policy.html",
+    "sourceQuality": "primary",
+    "publishDate": "2024-11-27",
+    "claims": [
+      {
+        "claim": "The University of Sydney announced a university-wide 'two-lane' AI assessment policy on 27 November 2024, taking effect from Semester 1 2025: Lane 1 consists of secure, in-person assessments (exams and in-semester tests) completed without AI, while Lane 2 consists of open assessments where all tools including generative AI may be used.",
+        "quote": "Lane 1 - Secure In-Person Assessments: Exams and in-semester tests requiring demonstrated knowledge without external aids. Lane 2 - Open Assessments: Allow use of all available tools, including generative AI, supporting contemporary learning.",
+        "importance": "central"
+      },
+      {
+        "claim": "Under the Sydney policy, AI use is permitted by default for all assessments except exams and in-semester tests, unless the unit coordinator/instructor opts out — meaning the default posture for take-home work is AI-allowed rather than AI-banned.",
+        "quote": "Allowed: AI use permitted by default for assessments except exams/in-semester tests, unless instructors opt out.",
+        "importance": "central"
+      },
+      {
+        "claim": "Students at Sydney are required to acknowledge (declare) their AI use and to demonstrate critical thinking and original work when using AI in open (Lane 2) assessments.",
+        "quote": "Required: Students must apply critical thinking, produce original work, and acknowledge AI use.",
+        "importance": "central"
+      },
+      {
+        "claim": "Sydney's stated rationale rejects blanket AI bans as unenforceable for take-home assessment, per Pro Vice-Chancellor Adam Bridgeman: unsupervised assessment cannot reliably exclude AI, so security is concentrated in supervised (Lane 1) formats.",
+        "quote": "It's no secret that any take-home assessment can be completed to a high level by AI, and it's not practical, enforceable or desirable to implement a blanket ban.",
+        "importance": "central"
+      },
+      {
+        "claim": "The policy is accompanied by faculty/student support infrastructure: staff training, a publicly available 'AI in Education' guide, free Microsoft Copilot access for students and staff, and the university-built Cogniti AI assistant with over 1,000 customized agents deployed.",
+        "quote": "Staff training and support provided ... Supported by publicly available AI in Education guide ... Microsoft Copilot access (free to students/staff); Cogniti AI assistant for personalized feedback; 1,000+ customized Cogniti agents deployed",
+        "importance": "supporting"
+      }
+    ]
+  },
+  {
+    "url": "https://www.ucl.ac.uk/teaching-learning/generative-ai-hub/three-categories-genai-use-assessment",
+    "sourceQuality": "primary",
+    "publishDate": null,
+    "claims": [
+      {
+        "claim": "UCL classifies GenAI use in assessment into three categories: Category 1 (GenAI tools cannot be used), Category 2 (GenAI tools can be used in an assistive role), and Category 3 (GenAI has an integral role in the assessment).",
+        "quote": "Category 1: GenAI tools cannot be used... Category 2: GenAI tools can be used in an assistive role... 'Students are permitted to use GenAI tools in a limited, critical and responsible way.' ... Category 3: GenAI has an integral role... 'GenAI is used as a primary tool during the assessment process.'",
+        "importance": "central"
+      },
+      {
+        "claim": "At UCL, the choice of GenAI category for each assessment is made at the individual staff/module level, not as a uniform institution-wide rule: the staff member setting the assessment decides, and module leaders must inform students of the permitted use.",
+        "quote": "The final decision about how GenAI may or may not be used is up to the staff member setting the assessment.",
+        "importance": "central"
+      },
+      {
+        "claim": "UCL requires students to acknowledge their use of GenAI in assessed work but does not require formal citation of GenAI tools, with acknowledgment guidance provided via UCL library referencing guides.",
+        "quote": "Students must acknowledge GenAI use, but do not need to cite it.",
+        "importance": "central"
+      },
+      {
+        "claim": "UCL treats misuse of GenAI in assessment as plagiarism or falsification under its academic misconduct framework (Academic Manual, not contract cheating), and prohibits staff from submitting student work into AI-detection tools.",
+        "quote": "GenAI misuse constitutes plagiarism/falsification, not contract cheating... 'Staff must not submit student work into such tools' for detection purposes... Academic Manual sections 9.2.5, 9.2.6c",
+        "importance": "supporting"
+      },
+      {
+        "claim": "UCL's Category 1 (no GenAI) assessments are secured through their format — in-person exams, class tests, vivas, labs and discussion-based assessments — rather than through detection of AI use, supporting a mapping to supervised/oral assessment types.",
+        "quote": "The purpose and format of these assessments makes it inappropriate or impractical for GenAI tools to be used.\" Examples include in-person exams, class tests, vivas, labs, and discussion-based assessments.",
+        "importance": "supporting"
+      }
+    ]
+  },
+  {
+    "url": "https://www.ucl.ac.uk/teaching-learning/generative-ai-hub/genai-and-academic-integrity-assessment",
+    "sourceQuality": "primary",
+    "publishDate": "Page update date not stated; linked staff toolkit published September 2023",
+    "claims": [
+      {
+        "claim": "UCL uses a three-category classification system for GenAI in assessment: Category 1 restricts GenAI to revision/preparation only (assessed work must be the student's own), Category 2 permits assistive uses (ideas, drafting, proofreading) with disclosure, and Category 3 additionally makes some GenAI use an essential part of the assessment.",
+        "quote": "Category 1: \"You might use GenAI tools to help you revise and prepare, but the work you complete for the assessment should be your own.\" Category 2: \"You could use GenAI to get ideas, help draft your work, or even proofread what you've written. Just make sure you keep a note of how you've used GenAI.\" Category 3: same as Category 2 \"but there will also be some essential use of GenAI as part of the assessment.\"",
+        "importance": "central"
+      },
+      {
+        "claim": "UCL explicitly does not use GenAI detection software when marking; instead, if a marker has concerns about a piece of work, the standard first step is a conversation (viva-style check) with the student to get more information.",
+        "quote": "UCL does not use GenAI detectors when marking. Instead, if a marker has any concerns about your work, they'll usually request a quick chat to get more information.",
+        "importance": "central"
+      },
+      {
+        "claim": "UCL requires students to acknowledge any GenAI tools used in creating assessed work, with a dedicated library guide on acknowledging AI (library-guides.ucl.ac.uk/referencing-plagiarism/acknowledging-AI).",
+        "quote": "If you've used GenAI tools to help with creating your work, you must acknowledge those tools.",
+        "importance": "central"
+      },
+      {
+        "claim": "The category framework is university-wide, but which category applies is decided per assessment/module, and permissible use is defined relative to the assessment's category rather than a single fixed list; students in doubt are directed to the module leader, indicating module-level discretion within the common framework.",
+        "quote": "There's no single list of fair and unfair uses of GenAI – it always depends on the category of the assessment. ... If you're ever in doubt about what is acceptable use, talk to the module leader.",
+        "importance": "central"
+      },
+      {
+        "claim": "UCL frames academic integrity around fairness/unfair advantage as the core principle for GenAI misconduct, and supports staff through a 'Using GenAI in learning and teaching' teaching toolkit (published September 2023) and a staff Moodle course.",
+        "quote": "Academic integrity is about fairness. If somebody gets an unfair advantage over other students, we consider this academic misconduct.",
+        "importance": "supporting"
+      }
+    ]
+  },
+  {
+    "url": "https://libguides.bodleian.ox.ac.uk/using-ai-to-support-academic-work/university-policies",
+    "sourceQuality": "primary",
+    "publishDate": "Page last updated 2026-04-23; underlying Oxford policy 'AI Use in Summative Assessment' published July 2025",
+    "claims": [
+      {
+        "claim": "Oxford's policy defaults to prohibition: generative AI may be used in assessments only when explicitly permitted, and students must follow the specific guidance of their tutors, supervisors, and department or faculty — i.e., a university-wide baseline rule with departmental/course-level discretion over what is permitted.",
+        "quote": "use of AI in assessments is only allowed when explicitly permitted ... always follow the guidance of their tutors, supervisors, and department or faculty.",
+        "importance": "central"
+      },
+      {
+        "claim": "Oxford has a formal university-level policy document titled 'AI Use in Summative Assessment' published by the Education Committee (governance.admin.ox.ac.uk/education-committee/policies/ai-use-in-summative-assessment), published July 2025.",
+        "quote": "[AI Use in Summative Assessment](https://governance.admin.ox.ac.uk/education-committee/policies/ai-use-in-summative-assessment) (published July 2025)",
+        "importance": "central"
+      },
+      {
+        "claim": "Where AI use is permitted, Oxford requires students to disclose it via citation/acknowledgment: AI must be cited like traditional sources with a clear acknowledgement of how AI was used in the work.",
+        "quote": "Students must cite AI as they would traditional sources and provide \"clear acknowledgement of how AI has been used in the work.\"",
+        "importance": "central"
+      },
+      {
+        "claim": "Oxford's misconduct framework treats unauthorised AI use as academic misconduct, and the university's plagiarism definition has been updated to include AI-generated content.",
+        "quote": "\"unauthorised use is considered academic misconduct\" with potential disciplinary consequences. ... The updated plagiarism definition now includes AI-generated content.",
+        "importance": "central"
+      },
+      {
+        "claim": "Oxford's core principles are based on adopting the Russell Group's five principles on generative AI in education (AI literacy, academic rigour and integrity, ethical/equitable access, equipping staff to guide students), with a stated exception permitting assistive AI tools (e.g., voice recognition, spelling/grammar checkers) as agreed disability accommodations.",
+        "quote": "Oxford adopted the Russell Group's five principles on generative AI in education ... Voice recognition, spelling/grammar checkers when agreed as reasonable adjustments",
+        "importance": "supporting"
+      }
+    ]
+  },
+  {
+    "url": "https://www.ctl.ox.ac.uk/ai",
+    "sourceQuality": "primary",
+    "publishDate": "Page undated; references policy published July 2025 and resources published April 2026 (page current as of 2026)",
+    "claims": [
+      {
+        "claim": "Oxford has a university-wide (not merely departmental) policy governing generative AI use in summative assessment, published in July 2025, that applies both to staff setting assessments and students undertaking them.",
+        "quote": "Published in July 2025, this University policy sets out the expectations on AI use for those setting summative assessment and students undertaking summative assessment.",
+        "importance": "central"
+      },
+      {
+        "claim": "Oxford's Centre for Teaching and Learning provides staff support in the form of a briefing note for course leaders (April 2026) on developing categories of permitted AI use in summative assessment and communicating those categories to students — indicating Oxford uses a category-based AI-permission classification defined at course level within the university policy.",
+        "quote": "Developing categories for AI use in summative assessment and communicating with students (briefing note for course leaders, April 2026)",
+        "importance": "central"
+      },
+      {
+        "claim": "The authoritative policy text is an Education Committee policy hosted on Oxford's governance site, titled 'AI use in summative assessment', with additional policy-related guidance for staff on SharePoint behind SSO.",
+        "quote": "AI use in summative assessment policy (https://governance.admin.ox.ac.uk/education-committee/policies/ai-use-in-summative-assessment) ... Policy-related guidance on SharePoint (requires SSO)",
+        "importance": "central"
+      },
+      {
+        "claim": "Oxford announced a university-wide AI framework in September 2025 and operates an AI Competency Centre, alongside a central 'Generative AI at Oxford' page (ox.ac.uk/gen-ai).",
+        "quote": "University AI framework announced: September 2025 ... Generative AI at Oxford (https://www.ox.ac.uk/gen-ai) ... AI Competency Centre (https://oerc.ox.ac.uk/ai-centre)",
+        "importance": "supporting"
+      },
+      {
+        "claim": "Oxford's earlier teaching-facing guidance on generative AI dates to December 2023 ('An introduction to the use of generative AI tools in teaching'), showing the July 2025 policy is the more recent, binding instrument.",
+        "quote": "An introduction to the use of generative AI tools in teaching (Oxford Teaching Idea, December 2023)",
+        "importance": "tangential"
+      }
+    ]
+  },
+  {
+    "url": "https://educational-innovation.sydney.edu.au/teaching@sydney/frequently-asked-questions-about-the-two-lane-approach-to-assessment-in-the-age-of-ai/",
+    "sourceQuality": "primary",
+    "publishDate": "2024-07-02 (updated 2026-04-21); authors Adam Bridgeman and Danny Liu",
+    "claims": [
+      {
+        "claim": "The University of Sydney's two-lane approach divides assessment into Lane 1 (secured, in-person 'assessment of learning' such as vivas, in-class tests, and exams, used to form trustworthy judgements) and Lane 2 (open/unsecured 'assessment for and as learning' at unit level where AI use is scaffolded and supported).",
+        "quote": "\"Assessment of learning\" and \"Secured, in person\" characterize Lane 1, while \"Assessment for and as learning\" and \"'Open' / unsecured\" characterize Lane 2.",
+        "importance": "central"
+      },
+      {
+        "claim": "From Semester 1 2025, Sydney's university-wide default academic integrity setting flipped: generative AI moved from prohibited-unless-expressly-allowed to allowed-unless-expressly-prohibited by the coordinator, making this an institution-level (not purely instructor-discretionary) policy.",
+        "quote": "For Semester 1, 2025, the default academic integrity setting will move from generative AI being prohibited except when expressly allowed by a coordinator to being allowed unless expressly prohibited by the coordinator.",
+        "importance": "central"
+      },
+      {
+        "claim": "Sydney explicitly rejects graded AI-permission scales or traffic-light systems for unsecured assessment: there is no intermediate ('amber') level, and AI use may only be restricted where restriction can be securely and reliably enforced (i.e., in supervised/secured settings).",
+        "quote": "In the two-lane approach, there is no 'amber' traffic light and AI use can only be restricted when we can do so securely and reliably.",
+        "importance": "central"
+      },
+      {
+        "claim": "The two-lane model is tied to program-level assessment design: student attainment is validated in secured assessments at key progression points across the program and before graduation, rather than securing every individual unit assessment.",
+        "quote": "students' learning attainment can be validated across their program at relevant progression points and before graduation.",
+        "importance": "central"
+      },
+      {
+        "claim": "Sydney supports staff for assessment redesign through Strategic Education Grants, workshops on generative AI and prompting, one-on-one consultations with academic developers, rubric templates emphasizing higher-order skills, and a shared collection of assessment exemplars.",
+        "quote": "Strategic Education Grants funded assessment redesign projects in 2024. Support includes: Workshops on \"generative AI essentials\" and prompting; One-on-one consultations with academic developers; Rubric templates emphasising \"higher order skills such as application, analysis, evaluation\"; a growing \"collection of assessment exemplars\".",
+        "importance": "supporting"
+      }
+    ]
+  },
+  {
+    "url": "https://www.ucl.ac.uk/study/current-students/exams-and-assessments/assessment-success-guide/engaging-generative-ai-your-education-and-assessment",
+    "sourceQuality": "primary",
+    "publishDate": "",
+    "claims": [
+      {
+        "claim": "UCL's institutional stance is to support rather than prohibit student use of generative AI, with the default position that students may use GenAI in an assistive role provided the final submission remains substantially their own work.",
+        "quote": "Rather than seek to prohibit your use of them, we will support you in using them effectively, ethically and transparently. ... use GenAI in an assistive role while making sure that the final submission is still substantially your own work.",
+        "importance": "central"
+      },
+      {
+        "claim": "UCL operates a category-based classification of AI permission levels for assessments (referencing 'Category 2' as the assistive-use category), with full category definitions maintained on UCL's Generative AI Hub for staff, indicating a university-wide framework applied at module/assessment level by individual teachers.",
+        "quote": "Staff resources on how to guide students on the use of GenAI in assessments can be found on the Generative AI Hub. Category 2 describes in more detail how GenAI might be used in an assistive role. ... Your teachers will give guidance on what ways (if at all) you are permitted to use GenAI.",
+        "importance": "central"
+      },
+      {
+        "claim": "UCL requires students to declare/acknowledge generative AI use when it has assisted in creating assessed work, with referencing guidance provided via Library Skills pages.",
+        "quote": "You should acknowledge GenAI use where it has been used to assist in the process of creating your work.",
+        "importance": "central"
+      },
+      {
+        "claim": "UCL explicitly does not use automated GenAI detection tools when marking; instead, suspected misconduct is handled through human review and students may be invited to an investigatory viva to probe authorship of their work.",
+        "quote": "UCL does not use GenAI detectors when marking. ... You may be invited to an investigatory viva to probe the authorship of your work.",
+        "importance": "central"
+      },
+      {
+        "claim": "Under UCL rules, presenting an entirely GenAI-written assessment as one's own work, or exceeding the permitted level of AI use in an assessment, constitutes plagiarism/academic misconduct.",
+        "quote": "It is not acceptable to use GenAI tools to write your entire assessment and present this as your own work.",
+        "importance": "supporting"
+      }
+    ]
+  },
+  {
+    "url": "https://arxiv.org/abs/2403.14692",
+    "sourceQuality": "primary",
+    "publishDate": "2024-03-15 (arXiv v1); journal publication AJET 40(4), 2024; arXiv last revised 2025-02-25",
+    "claims": [
+      {
+        "claim": "The AI Assessment Scale (AIAS) by Perkins, Furze, Roe, and MacVaugh is structured as a five-level framework ranging from 'No AI' to 'Full AI', designed to let educators specify permitted GenAI use per assessment while emphasizing human input and critical thinking.",
+        "quote": "The framework contains \"five levels, ranging from 'No AI' to 'Full AI'\" to help educators design assessments emphasizing human input and critical thinking while permitting GenAI use strategically.",
+        "importance": "central"
+      },
+      {
+        "claim": "A pilot implementation of the AIAS at British University Vietnam resulted in a significant reduction in GenAI-related academic misconduct cases.",
+        "quote": "Results showed reduced misconduct cases, a 5.9% increase in student attainment, and 33.3% higher module passing rates.",
+        "importance": "supporting"
+      },
+      {
+        "claim": "The AIAS pilot was associated with a 5.9% increase in overall student attainment and a 33.3% increase in module passing rates across the institution.",
+        "quote": "5.9% increase in overall student attainment across the institution; 33.3% increase in module passing rates",
+        "importance": "supporting"
+      },
+      {
+        "claim": "The AIAS is positioned as an alternative to banning GenAI tools, enabling pedagogical redesign of assessments (including multimodal student submissions) while maintaining academic integrity.",
+        "quote": "Rather than banning tools, this pilot study at British University Vietnam tested the AIAS framework... The framework enabled pedagogical shifts including multimodal submissions while maintaining academic integrity.",
+        "importance": "central"
+      },
+      {
+        "claim": "The paper was published in the Australasian Journal of Educational Technology 40(4), 2024, pp. 38-55, with the arXiv version last revised on February 25, 2025; note this paper documents the original 5-level AIAS, not the later revised AIAS version 2 (which is described in a separate 2024 update paper).",
+        "quote": "Published in the Australasian Journal of Educational Technology, Volume 40(4), 2024, pp. 38-55... Revised: March 25, 2024 (v2) and February 25, 2025 (v3)",
+        "importance": "supporting"
+      }
+    ]
+  },
+  {
+    "url": "https://www.ucl.ac.uk/teaching-learning/generative-ai-hub/designing-assessments-ai-enabled-world",
+    "sourceQuality": "primary",
+    "publishDate": "2023-05 (Assessment Change Timeline reference; page described as an evolving resource, exact publish date not stated)",
+    "claims": [
+      {
+        "claim": "UCL's assessment-design guidance for generative AI operates at programme/module level (instructor and programme discretion within institutional frameworks), not as a single institution-wide prescriptive rule: staff are directed to adapt policy and practice at programme or module level and discuss changes with teaching teams.",
+        "quote": "You can use this series of six videos to guide changes to policy and practice at programme or module level",
+        "importance": "central"
+      },
+      {
+        "claim": "UCL requires instructors to communicate per-assignment AI permissions to students — i.e., disclosure of what AI use is acceptable is set at the assignment level by the instructor.",
+        "quote": "Make clear to your students what is acceptable use of AI in the context of your assignments, and what is not.",
+        "importance": "central"
+      },
+      {
+        "claim": "UCL frames unattributed AI-generated work as academic misconduct and routes enforcement through existing academic integrity procedures (Academic Manual Chapter 6, Section 9 Student Academic Misconduct Procedure) rather than a new AI-specific detection regime.",
+        "quote": "they must not try to pass off work created by such tools as their own as this would constitute academic misconduct",
+        "importance": "central"
+      },
+      {
+        "claim": "UCL provides concrete staff support resources for assessment redesign: an 'Assessment Menu' of 40 cards with redesign options aligned to the Assessment Framework for taught programmes, plus six guidance videos covering topics such as revising exam/essay questions, converting generic to scenario-based questions, and upgrading multiple-choice questions.",
+        "quote": "40 different cards ... different options to consider when making changes to your assessment ... aligned to the Assessment Framework for taught programmes",
+        "importance": "central"
+      },
+      {
+        "claim": "This specific page does NOT contain UCL's three-category AI-use classification (Category 1: AI cannot be used; Category 2: assistive role; Category 3: integral role); that framework lives on a separate UCL page ('Using AI tools in assessment', https://www.ucl.ac.uk/teaching-learning/using-ai-tools-assessment) which this page links to. The page's core principle is fostering trust and academic integrity while teaching students the capabilities, limitations and ethical implications of AI.",
+        "quote": "promote an environment of trust and responsibility with students through enhanced assessment practice and the fostering of a strong sense of academic integrity",
+        "importance": "supporting"
+      }
+    ]
+  },
+  {
+    "url": "https://aiassessmentscale.com/",
+    "sourceQuality": "primary",
+    "publishDate": "2024 (AIAS Version 2 release; site current as of 2026)",
+    "claims": [
+      {
+        "claim": "The AI Assessment Scale (AIAS) was developed by Mike Perkins, Leon Furze, Jasper Roe, and Jason MacVaugh, and its latest version is Version 2, released in 2024 (initial release 2023).",
+        "quote": "Mike Perkins, Leon Furze, Jasper Roe, and Jason MacVaugh developed the AIAS. ... Initial Release: 2023 ... Latest Version: Version 2 (2024)",
+        "importance": "central"
+      },
+      {
+        "claim": "The current AIAS consists of exactly five levels: Level 1 'No AI', Level 2 'AI Planning', Level 3 'AI Collaboration', Level 4 'Full AI', and Level 5 'AI Exploration'.",
+        "quote": "Level 1 - No AI ... Level 2 - AI Planning ... Level 3 - AI Collaboration ... Level 4 - Full AI ... Level 5 - AI Exploration",
+        "importance": "central"
+      },
+      {
+        "claim": "At Level 1 (No AI), students complete assessments entirely without AI assistance in a controlled (supervised) environment, which maps to invigilated/secured assessment formats.",
+        "quote": "Students complete assessments \"entirely without AI assistance in a controlled environment\" relying on existing knowledge and skills.",
+        "importance": "central"
+      },
+      {
+        "claim": "Levels 2-4 define a graduated permission structure: Level 2 restricts AI to pre-task activities (brainstorming, outlining, initial research), Level 3 permits AI in drafting and feedback with required critical evaluation of AI outputs, and Level 4 allows extensive AI use directed by the student throughout the task.",
+        "quote": "AI assists with \"pre-task activities such as brainstorming, outlining and initial research\" ... AI helps with \"idea generation, drafting, feedback, and refinement,\" requiring students to critically evaluate and modify AI outputs ... Students may \"use AI extensively throughout\" work, \"directing AI to achieve assessment goals\"",
+        "importance": "central"
+      },
+      {
+        "claim": "The AIAS has been adopted by hundreds of institutions globally, translated into 30+ languages, and was recognized by Australia's higher education regulator TEQSA in 2024 as an implementation option — but the official site itself does not prescribe specific assessment formats or mandatory AI-use declaration practices.",
+        "quote": "Adopted by hundreds of schools and universities globally ... Recognized by Australia's TEQSA (2024) as an implementation option ... The site does not detail specific recommended assessment formats or mandatory declaration/disclosure practices.",
+        "importance": "supporting"
+      }
+    ]
+  },
+  {
+    "url": "https://teaching.center.uiowa.edu/ai-assessment-scale-reflecting-ai-assignment-design",
+    "sourceQuality": "secondary",
+    "publishDate": "Unknown (content references materials through December 2024 and early 2025)",
+    "claims": [
+      {
+        "claim": "The AI Assessment Scale (AIAS), created by Perkins, Furze, Roe, and MacVaugh (2024), consists of five levels: No AI, AI Planning, AI Collaboration, Full AI, and AI Exploration — matching the updated/revised 2024 version of the scale rather than the original 2023 wording.",
+        "quote": "The page presents the original AIAS framework created by Perkins, Furze, Roe, and McVaugh (2024)... Levels: No AI; AI Planning; AI Collaboration; Full AI; AI Exploration.",
+        "importance": "central"
+      },
+      {
+        "claim": "AIAS Level 1 (No AI) requires students to complete assessments entirely without AI in controlled environments, which maps directly to supervised/invigilated exam formats in an assessment-type typology.",
+        "quote": "Students complete assessments entirely without AI, relying on existing knowledge and skills in controlled environments",
+        "importance": "central"
+      },
+      {
+        "claim": "AIAS Level 3 (AI Collaboration) permits AI assistance with drafting, feedback, and refinement, but requires students to critically evaluate and modify AI-generated content — corresponding to AI-critique/verification assessment designs.",
+        "quote": "AI assists with drafting, feedback, and refinement; students must critically evaluate and modify AI-generated content",
+        "importance": "central"
+      },
+      {
+        "claim": "AIAS Level 5 (AI Exploration) involves using AI creatively for novel problem-solving, with students and instructors co-designing assessments.",
+        "quote": "AI used creatively for novel problem-solving and innovative solutions; students and instructors co-design assessments",
+        "importance": "supporting"
+      },
+      {
+        "claim": "The University of Iowa Center for Teaching recommends operationalizing AIAS through process-oriented assessment design: staged submissions (topic selection, outlining, drafting, revision) that make student thinking visible, with clear AI-use expectations communicated at each step — an example of process-based assessment as faculty support guidance.",
+        "quote": "Break assignments into staged submissions (topic selection, outlining, drafting, revision); Make student thinking visible throughout the process; Communicate clear expectations about AI use at each step",
+        "importance": "supporting"
+      }
+    ]
+  },
+  {
+    "url": "https://leonfurze.com/2024/08/28/updating-the-ai-assessment-scale/",
+    "sourceQuality": "primary",
+    "publishDate": "2024-08-28",
+    "claims": [
+      {
+        "claim": "AIAS Version 2 (2024, Perkins/Furze/Roe/MacVaugh) consists of five levels: Level 1 No AI, Level 2 AI Planning, Level 3 AI Collaboration, Level 4 Full AI, and Level 5 AI Exploration — the new Level 5 being an exploratory level co-designed with AI, including experimentation with agents and multimodal tools.",
+        "quote": "The new level five is an exploratory level where students, educators, and generative artificial intelligence work together to identify new ways of meeting learning outcomes.",
+        "importance": "central"
+      },
+      {
+        "claim": "In the update from Version 1 to Version 2, the original Level 4 ('AI + human evaluation') was removed and the previous Level 5 'Full AI' was moved down to become Level 4.",
+        "quote": "Most notably, we have removed level four, formerly the 'AI + human evaluation' level, and replaced it with the previous level five 'Full AI'.",
+        "importance": "central"
+      },
+      {
+        "claim": "AIAS v2 explicitly frames the scale around assessment validity rather than security: the authors state traditional assessment security is only achievable at Level 1 (No AI), while validity can be maintained at all five levels — directly relevant to mapping AI-permission levels onto secure/supervised vs. open assessment formats.",
+        "quote": "In the revised version, we take the stance that assessment security, in the traditional sense, is only possible at Level 1, but that assessment validity is possible throughout.",
+        "importance": "central"
+      },
+      {
+        "claim": "Version 2 deliberately abandons the red-to-green gradient and hierarchical presentation of Version 1 in favour of five distinct, accessibility-friendly colours and a non-hierarchical (circular) representation, signalling that no level is inherently 'better' — educators choose the level appropriate to context, discipline, and assessment type.",
+        "quote": "We rejected the idea of a gradient, since it can be difficult for partially sighted people to discern between levels.",
+        "importance": "supporting"
+      },
+      {
+        "claim": "AIAS Version 1 was published in the peer-reviewed Journal of University Teaching and Learning Practice (JUTLP) and piloted at British University Vietnam, giving the framework an academic (not merely blog-level) provenance.",
+        "quote": "This version, which I will call Version 1, is the most popular and widely used iteration of the AIAS, and was published in JUTLP and a forthcoming peer-reviewed publication based on the pilot study at British University Vietnam.",
+        "importance": "supporting"
+      }
+    ]
+  },
+  {
+    "url": "https://educational-innovation.sydney.edu.au/teaching@sydney/program-level-assessment-two-lane/",
+    "sourceQuality": "primary",
+    "publishDate": "2024-09-12",
+    "claims": [
+      {
+        "claim": "The University of Sydney's two-lane approach divides assessment into Lane 1 'assessment of learning' (secured, in-person formats such as interactive oral assessments, viva voces, contemporaneous in-class assessments, tests and exams) and Lane 2 'assessment for learning' (open/unsecured assessments where AI use is scaffolded and supported).",
+        "quote": "in person interactive oral assessments; viva voces; contemporaneous in-class assessments and skill development; tests and exams ... As relevant, use of AI scaffolded & supported",
+        "importance": "central"
+      },
+      {
+        "claim": "In the two-lane model, AI use in Lane 1 (secured) assessments 'may or may not be allowed by examiner', while Lane 2 assessments expect students to engage productively with generative AI — i.e., the AI-permission level is set per lane rather than by a blanket ban.",
+        "quote": "May or may not be allowed by examiner",
+        "importance": "central"
+      },
+      {
+        "claim": "The two-lane approach is anchored in university-wide policy: it is referenced in Sydney's Coursework Policy and Assessment Procedures and aligned with TEQSA / Higher Education Standards Framework requirements, making it mandated rather than left to individual faculty discretion.",
+        "quote": "Assessment practices must be integrated into program design (Principle 5, Coursework Policy)",
+        "importance": "central"
+      },
+      {
+        "claim": "Sydney's rationale for the two-lane design is that securing every assessment is infeasible, so secured (Lane 1) assessments are placed strategically at program-level progression points and before graduation to validate learning outcomes, while unit-level assessments remain open.",
+        "quote": "Trying to secure all assessments in units of study is untenable from a staff and student workload point of view",
+        "importance": "central"
+      },
+      {
+        "claim": "The article, published 12 September 2024 by Adam Bridgeman, Danny Liu and Ruth Weeks on Teaching@Sydney, frames the two-lane approach at the program level, requiring assessment and feedback to be integrated across units, courses and year groups with validation at progression checkpoints.",
+        "quote": "Assessment and feedback are integrated to support learning across units of study, courses, course components and year groups",
+        "importance": "supporting"
+      }
+    ]
+  },
+  {
+    "url": "https://aied.talic.hku.hk/aipolicy/",
+    "sourceQuality": "primary",
+    "publishDate": "",
+    "claims": [
+      {
+        "claim": "HKU's TALIC AI policy page frames its institutional GenAI-in-education policy around six areas — access, security, AI literacy, pedagogy, assessment, and integrity — rather than a graded AI-permission classification scheme (no lane/level system appears on this page).",
+        "quote": "Ensuring equitable access for all teachers and students is important ... Strong measures are necessary to maintain data security ... Rethinking pedagogy becomes essential",
+        "importance": "central"
+      },
+      {
+        "claim": "HKU requires students to disclose AI use through citation plus a declaration describing the human judgment and oversight applied, which maps to a 'declaration/acknowledgment' disclosure mechanism.",
+        "quote": "The use of AI tools should be properly cited to state its contributions, alongside a declaration of how human judgment and oversight were exercised to achieve the final product.",
+        "importance": "central"
+      },
+      {
+        "claim": "HKU places accountability for submitted work on students as an integrity principle, holding them responsible for all assessed work regardless of AI involvement.",
+        "quote": "Students are accountable for all work they submit for assessments",
+        "importance": "central"
+      },
+      {
+        "claim": "The decision of whether and how to integrate GenAI into assessments is framed as a matter for faculty/teacher consideration, suggesting course-level discretion within university principles rather than a single mandated rule.",
+        "quote": "consider if they will include and/or integrate GenAI into assessments",
+        "importance": "supporting"
+      },
+      {
+        "claim": "HKU (via TALIC) provides faculty support materials including assessment redesign resources and classroom-integration guidance, though the policy page itself does not contain the templates.",
+        "quote": "References exist to \"Resources for Assessment Redesign\" and guidance on \"Incorporating GenAI in your classroom\"",
+        "importance": "supporting"
+      }
+    ]
+  },
+  {
+    "url": "https://www.ntu.edu.sg/news/detail/ntu-statement-on-the-use-of-ai-in-education",
+    "sourceQuality": "primary",
+    "publishDate": "2025-06-24",
+    "claims": [
+      {
+        "claim": "NTU's official position (statement dated 24 June 2025) is that generative AI use by students is permitted as the default across the university, with the stated goal of equipping students to use AI productively, ethically, and critically.",
+        "quote": "AI is here to stay. At NTU, our goal is to equip students with the knowledge and skills to use AI technologies productively, ethically, and critically.",
+        "importance": "central"
+      },
+      {
+        "claim": "NTU requires students to declare their use of AI and takes the position that students remain fully responsible for AI-generated content, including verifying factual accuracy and citing sources.",
+        "quote": "When using AI, students are ultimately responsible for the content generated. They must ensure factual accuracy and cite all sources properly.",
+        "importance": "central"
+      },
+      {
+        "claim": "NTU's policy grants individual instructors course-level discretion to prohibit generative AI for specific assignments for pedagogical reasons, provided the prohibition is clearly communicated to students — i.e., the AI-permission level is set per assessment, not by a single university-wide allow/ban rule.",
+        "quote": "Some professors may prohibit Gen AI for certain assignments for specific pedagogical reasons. In such cases, the reason for disallowing it is clearly communicated to students.",
+        "importance": "central"
+      },
+      {
+        "claim": "NTU has enforced academic misconduct penalties under this framework: three students were penalized in a course where the professor had prohibited AI in order to assess research skills, originality, and independent thinking.",
+        "quote": "The statement references three students penalized in a course where the professor prohibited AI to \"assess students' research skills, and their originality and independent thinking,\" demonstrating misconduct enforcement occurs.",
+        "importance": "supporting"
+      }
+    ]
+  },
+  {
+    "url": "https://poorvucenter.yale.edu/teaching/teaching-resource-library/ai-guidance-for-teachers/ai-course-assignment-design/sample-ai",
+    "sourceQuality": "primary",
+    "publishDate": "",
+    "claims": [
+      {
+        "claim": "Yale's AI syllabus policy operates at instructor discretion rather than as a uniform university-wide rule: the Poorvu Center provides sample statements and notes instructors have latitude in setting course AI policy.",
+        "quote": "instructors have a lot of latitude in how they use AI",
+        "importance": "central"
+      },
+      {
+        "claim": "The Poorvu Center's sample syllabus statements span a spectrum of AI permission categories, from fully prohibited to permitted-with-attribution, permitted-with-disclosure, and encouraged/required AI collaboration — usable as a de facto multi-level permission classification.",
+        "quote": "Prohibited... Permitted with Attribution... Permitted with Disclosure... Encouraged/Required: Explicit AI collaboration assignments after initial independent work",
+        "importance": "central"
+      },
+      {
+        "claim": "Yale's sample statements specify a concrete citation format for student AI-use disclosure requiring the prompt, access date, and URL.",
+        "quote": "1) the prompt you submitted to the bot, 2) the date of access, and 3) the URL",
+        "importance": "central"
+      },
+      {
+        "claim": "One sample statement requires students to disclose not merely that they used ChatGPT but how they used it, via a footnote — a process-disclosure model of acknowledgment.",
+        "quote": "You must include a footnote describing not just that you used ChatGPT...but how you used it",
+        "importance": "supporting"
+      },
+      {
+        "claim": "Some Yale sample statements gate AI use behind advance instructor permission, requiring students to justify intended use and learning benefit.",
+        "quote": "how you intend to use the tool and (b) how using it will enhance your learning",
+        "importance": "supporting"
+      }
+    ]
+  },
+  {
+    "url": "https://poorvucenter.yale.edu/teaching/teaching-resource-library/ai-guidance-for-teachers",
+    "sourceQuality": "primary",
+    "publishDate": "",
+    "claims": [
+      {
+        "claim": "Yale's generative AI policy for teaching is set at the individual course level (instructor discretion), not as a university-wide uniform rule; the Poorvu Center encourages instructors to adapt model policies to their own courses.",
+        "quote": "Generative AI use is subject to individual course policies. We encourage all instructors to adapt our model policies for their specific course and learning goals.",
+        "importance": "central"
+      },
+      {
+        "claim": "Yale treats unattributed insertion of AI-generated text into assignments as an academic integrity violation under Yale College Academic Regulations, implying attribution/acknowledgment is the required disclosure mechanism.",
+        "quote": "Inserting AI-generated text into an assignment without proper attribution is a violation of academic integrity",
+        "importance": "central"
+      },
+      {
+        "claim": "The Poorvu Center explicitly does not endorse the use of automated AI detection tools as a verification method; misconduct is handled through standard Yale College academic integrity procedures instead.",
+        "quote": "The Poorvu Center does not currently support the use of AI detection tools.",
+        "importance": "central"
+      },
+      {
+        "claim": "Yale provides faculty support resources including sample AI syllabus statements (templates), 'AI-Resilient Assessment' guidance for assignment redesign, assignment case studies, AI Course Revision Grants, and Student AI Liaisons — but no formal tiered AI-permission classification system (no lanes/levels scale) is presented on this page.",
+        "quote": "Sample AI Syllabus Statements ... AI-Resilient Assessment ... Assignment Case Studies ... AI Course Revision Grant ... Student AI Liaisons",
+        "importance": "central"
+      },
+      {
+        "claim": "Yale frames its guidance around 'Guiding Principles for Teaching and Learning with AI,' emphasizing concerns about academic integrity, data privacy, bias and inaccuracy, pedagogical effectiveness, and FERPA compliance.",
+        "quote": "academic integrity, data privacy, bias and inaccuracy, and pedagogical effectiveness",
+        "importance": "supporting"
+      }
+    ]
+  },
+  {
+    "url": "https://oue.fas.harvard.edu/faculty-resources/generative-ai-guidance/",
+    "sourceQuality": "primary",
+    "publishDate": null,
+    "claims": [
+      {
+        "claim": "Harvard FAS takes a course-level discretion approach: there is no single FAS-wide rule on AI use, but every faculty member is required to set and communicate a generative AI policy for their own course.",
+        "quote": "All faculty are required to inform students of the policies governing generative AI use in class.",
+        "importance": "central"
+      },
+      {
+        "claim": "Harvard FAS provides three template course policies representing a three-category AI permission structure: maximally restrictive (AI forbidden at all stages), fully-encouraging (AI allowed with acknowledgment/citation), and a mixed approach (AI allowed only on designated assignments).",
+        "quote": "We specifically forbid the use of ChatGPT or any other generative artificial intelligence (AI) tools at all stages of the work process",
+        "importance": "central"
+      },
+      {
+        "claim": "Under Harvard FAS's permissive and mixed template policies, students must disclose AI use through acknowledgment and citation, and faculty must post their AI policy on the course Canvas site.",
+        "quote": "Any such use must be appropriately acknowledged and cited",
+        "importance": "central"
+      },
+      {
+        "claim": "Harvard FAS explicitly advises faculty not to rely on automated AI-detection tools and does not plan to provide detection or blocking software; violations of course AI policies are instead handled as academic misconduct.",
+        "quote": "It would be inadvisable to count on automated methods for GAI detection.",
+        "importance": "central"
+      },
+      {
+        "claim": "Harvard FAS prohibits faculty from entering student work into generative AI systems without documented student permission, citing lack of privacy guarantees.",
+        "quote": "Faculty cannot input student work into AI systems without \"documented permission from students,\" as these tools offer no privacy guarantees.",
+        "importance": "supporting"
+      }
+    ]
+  },
+  {
+    "url": "https://libguides.nus.edu.sg/aiinformationdiscovery/aiguidelines",
+    "sourceQuality": "primary",
+    "publishDate": "2026-05-29",
+    "claims": [
+      {
+        "claim": "NUS has a single institutional policy document titled 'Policy for Use of AI in Teaching and Learning', hosted by the NUS Centre for Teaching, Learning and Technology (CTLT), with the current PDF version uploaded in April 2026 (per the URL path /2026/04/), making it the canonical university-level policy source rather than a faculty- or course-level document.",
+        "quote": "[NUS's Policy for Use of AI in Teaching and Learning](https://ctlt.nus.edu.sg/wp-content/uploads/2026/04/Policy-for-Use-of-AI-in-Teaching-and-Learning.pdf#page=5)",
+        "importance": "central"
+      },
+      {
+        "claim": "NUS's official AI guidance for students is organized around three core themes: the Human-AI Partnership (smart, responsible, wise use), the Limitations of AI, and Academic Integrity / AI best practices in academic work (prohibiting plagiarism and requiring proper attribution of AI use).",
+        "quote": "The page lists these as clickable section titles: \"The Human-AI Partnership\", \"Limitations of AI\", \"AI Best Practices in Academic Work\"",
+        "importance": "supporting"
+      },
+      {
+        "claim": "NUS provides a formal student training/orientation module on AI use, referenced as 'THE1005 on AI Use for Students', delivered through the NUSOne year-one platform — indicating student-facing AI literacy support rather than only faculty-facing guidance.",
+        "quote": "THE1005 on AI Use for Students on the [NUSOne page](https://www.nus.edu.sg/nusone/year-one/)",
+        "importance": "supporting"
+      },
+      {
+        "claim": "The NUS Libraries AI guidelines page was updated as recently as May 2026, indicating the guidance reflects the latest (2026) revision of NUS's AI policy.",
+        "quote": "Last Updated: May 29, 2026 2:44 PM",
+        "importance": "tangential"
+      },
+      {
+        "claim": "This LibGuide page itself does not contain a tiered AI-permission classification scheme, declaration wording, verification/misconduct procedures, or faculty assignment-redesign resources; those details reside in the linked CTLT policy PDF, which should be fetched directly for the assessment-typology mapping.",
+        "quote": "No specific AI-permission levels or tiered assessment classifications are detailed in this content. ... No verification methods or academic misconduct procedures are outlined in this excerpt. ... No faculty support resources are mentioned in this content.",
+        "importance": "supporting"
+      }
+    ]
+  },
+  {
+    "url": "https://leonfurze.com/wp-content/uploads/2025/09/JUTLPFinalPerkins_JUTLP_2025.pdf",
+    "sourceQuality": "primary",
+    "publishDate": "2025-09-27",
+    "claims": [
+      {
+        "claim": "The refined AIAS (2025) retains a five-level structure with renamed levels: Level 1 'No AI', Level 2 'AI Planning', Level 3 'AI Collaboration', Level 4 'Full AI', and Level 5 'AI Exploration' — a newly introduced level anticipating future AI-augmented assessment. (Note: the vignette section headings render Level 2 as 'AI-Assisted Planning' and Level 3 as 'AI-Assisted Task Completion'.)",
+        "quote": "The AIAS features five distinct levels ranging from \"No AI\" to \"AI Exploration\", allowing educators to select the appropriate level of the scale based on learning outcomes and context... we introduce an additional level, 'AI exploration'. ... Level 1 – No AI ... Level 2 – AI Planning ... Level 3 – AI Collaboration ... Level 4 – Full AI ... Level 5 – AI Exploration",
+        "importance": "central"
+      },
+      {
+        "claim": "The 2025 revision removed the original Level 3 requirement that students submit an appendix of their original non-AI work, on the grounds that detection methods cannot reliably verify such submissions; the revision also replaced the traffic-light color scheme with a neutral, non-hierarchical palette and a circular representation.",
+        "quote": "we removed the previous Level 3 requirement for students to include an appendix showing their original work, acknowledging that the current detection methods cannot reliably verify such submissions. ... Key changes include moving away from the traffic light colour scheme to avoid implying hierarchical values",
+        "importance": "central"
+      },
+      {
+        "claim": "Revised Level 1 (No AI) explicitly requires controlled, supervised assessment environments rather than honour systems or detection tools, and the authors recommend staging 'No AI' assessments at key points in a program to maintain overall assessment validity.",
+        "quote": "Level 1 assessments should occur in supervised settings where the absence of AI can be assured, rather than relying on honour systems or detection tools for take-home work. ... We also recommend staging such No AI assessments at key points in a program to maintain overall assessment validity.",
+        "importance": "central"
+      },
+      {
+        "claim": "The authors position the AIAS as complementary to the University of Sydney two-lane model: the AIAS addresses assessment design/redesign while the two-lane model addresses assessment security, with a published mapping (Level 1 ↔ Lane 1 Secure Assessments; Levels 2-5 ↔ Lane 2 Open Assessments).",
+        "quote": "the AIAS is complementary to the two-lane model since they speak to different aspects of assessment design (AIAS) and assessment security (two-lane). A comparison of the AIAS and two-lane model is shown in Table 1.",
+        "importance": "central"
+      },
+      {
+        "claim": "The paper argues GenAI text detectors are unreliable and cannot be recommended for summative assessment, and warns that merely labelling an unchanged task with an AIAS level is an ignorable 'discursive' change — implementation must involve structural task redesign (e.g., prompt logs, staged checkpoints, evidence of process, revised marking criteria).",
+        "quote": "GenAI text detectors are commonly used as adversarial tools... but these tools are unreliable... they cannot be recommended for use in summative assessment. ... Simply labelling an unchanged task 'Level 3' or 'Level 4' is a discursive change that students can ignore... educators should... redesign the specific mechanics of the task: the role GenAI may play, required evidence of process, staged checkpoints, and marking criteria.",
+        "importance": "supporting"
+      }
+    ]
+  },
+  {
+    "url": "https://communitystandards.stanford.edu/generative-ai-policy-guidance",
+    "sourceQuality": "primary",
+    "publishDate": "2023-02-16",
+    "claims": [
+      {
+        "claim": "Stanford's generative AI policy operates at the course-instructor discretion level: the Board on Conduct Affairs (BCA) sets only a university-wide default rule under the Honor Code, while individual instructors may allow or disallow any uses of generative AI in their own courses.",
+        "quote": "Individual course instructors are free to set their own policies regulating the use of generative AI tools in their courses, including allowing or disallowing some or all uses of such tools.",
+        "importance": "central"
+      },
+      {
+        "claim": "Stanford's default rule (when an instructor has said nothing) treats generative AI use like assistance from another person, and using AI to substantially complete an assignment or exam — e.g., entering exam or assignment questions — is prohibited under the Honor Code.",
+        "quote": "Absent a clear statement from a course instructor, use of or consultation with generative AI shall be treated analogously to assistance from another person. In particular, using generative AI tools to substantially complete an assignment or exam (e.g. by entering exam or assignment questions) is not permitted.",
+        "importance": "central"
+      },
+      {
+        "claim": "Stanford requires students to acknowledge (disclose) any non-incidental use of generative AI, with a default of disclosing when in doubt — an acknowledgment-based disclosure model rather than a structured declaration form.",
+        "quote": "Students should acknowledge the use of generative AI (other than incidental use) and default to disclosing such assistance when in doubt.",
+        "importance": "central"
+      },
+      {
+        "claim": "Stanford instructs faculty to communicate their course-specific AI policy via the syllabus, and the Office of Community Standards recommends giving students advance notice if AI-detection software may be used on submitted work.",
+        "quote": "Course instructors should set such policies in their course syllabi and clearly communicate such policies to students. ... OCS recommends course instructors provide clear advance notice that they may use detection software to review work submitted for use of generative AI.",
+        "importance": "central"
+      },
+      {
+        "claim": "The Stanford BCA guidance was adopted on February 16, 2023, is framed as Honor Code policy guidance (violations fall under the student conduct/Honor Code process), and the BCA states it may update the guidance as AI tools develop; the page has since moved to the BCA Guidance & Recommendations page (original URL 301-redirects there).",
+        "quote": "Note: Guidance adopted on February 16, 2023 ... The BCA will continue to monitor developments in these tools and their use in academic settings and may update this guidance.",
+        "importance": "supporting"
+      }
+    ]
+  },
+  {
+    "url": "https://tl.hku.hk/genai/",
+    "sourceQuality": "primary",
+    "publishDate": "Policy endorsed by HKU Senate June 2023; policy dissemination PDF dated September 2023; web pages updated on an ongoing basis (service page lists 2025-era models)",
+    "claims": [
+      {
+        "claim": "HKU operates under a university-wide GenAI policy endorsed by the Senate in June 2023 that serves as a framework, with the detailed policy document (dated September 2023) hosted on the HKU intranet behind institutional login; implementation guidance is developed by a cross-university working group chaired by the PVC (Teaching and Learning) via TALIC.",
+        "quote": "HKU's GenAI policy endorsed by Senate in June 2023, provides a framework for engaging with new technology.",
+        "importance": "central"
+      },
+      {
+        "claim": "HKU's academic integrity rule treats misrepresentation of AI work as one's own as misconduct referred to the university disciplinary committee, and places the responsibility on instructors to specify per assignment how far AI use is allowed — i.e., AI permission level is decided at course/assignment level within university-wide principles, not via a fixed university-wide scale.",
+        "quote": "ANY misuse of AI or misrepresentation of AI work as one's own independent creative work violates the HKU regulations as well as generally accepted principles of community, integrity and honor. ... it is essential that staff clearly explain to students the purpose of each assignment and/or assessment, and how this purpose has influenced their decisions about the extent to which use of AI is allowed/restricted.",
+        "importance": "central"
+      },
+      {
+        "claim": "HKU's recommended disclosure method is a student acknowledgment of GenAI use on the assignment cover page plus an explanation of how AI was used, optionally with submission of prompts, LLM names, and AI-generated responses in appendices — matching the 'AI 사용기록 제출(usage-log submission)' assessment type.",
+        "quote": "There could be a statement requiring students to acknowledge their use of GenAI on the assignment cover page and to briefly explain how they have used the AI-generated information to undertake their work. ... require students to submit their AI prompts, names of large language models (LLMs) and AI-generated response in appendices.",
+        "importance": "central"
+      },
+      {
+        "claim": "HKU's assessment guidance uses a purpose-based (skills-development) test rather than a numbered scale to distinguish appropriate from inappropriate AI use, and provides faculty support tools including a downloadable 'Course Cover Sheet for Acceptable Use of AI Tools' and checklists on appropriate/inappropriate AI use.",
+        "quote": "if an assignment is focusing on specific personal skills to be developed by the student, then the use of AI in a way that obviates the development of those skills would be inappropriate.",
+        "importance": "central"
+      },
+      {
+        "claim": "HKU provides institutional GenAI access to all students and staff (GenAI Web App and API with GPT-4/GPT-5 variants, DeepSeek, DALL-E 3, Gemini models), with students allotted up to 500,000 tokens per month, restricted to teaching, learning, work and research purposes.",
+        "quote": "Up to 500,000 tokens a month for both web apps. ... Limited to teaching, learning, work and research-related purposes only.",
+        "importance": "supporting"
+      }
+    ]
+  },
+  {
+    "url": "https://www.monash.edu/learning-teaching/teachhq/Teaching-practices/artificial-intelligence/ai-and-assessment",
+    "sourceQuality": "primary",
+    "publishDate": "2025-09 (page footer: \\\"Last updated: Sep 2025\\\"; content verified via Wayback snapshot of 2026-06-08)",
+    "claims": [
+      {
+        "claim": "Monash devolves AI-in-assessment decisions to the unit level: Chief Examiners (responsible for each unit's assessment regime) must specify where and how AI may be used in assessments, within the university-wide framing of the institutional position on responsible AI use and the Academic Integrity Policy; any restriction on AI must have an articulated pedagogical or accreditation rationale.",
+        "quote": "Chief Examiners, who are responsible for the assessment regimes in units, must specify where and how AI may be used in assessments. AI use also needs to be clearly and openly acknowledged by students, in line with what has been specified by the Chief Examiner... Any restrictions placed on AI use must be for clearly articulated pedagogical or accreditation reasons and accompanied by appropriate assessment security measures.",
+        "importance": "central"
+      },
+      {
+        "claim": "Rather than a numbered scale, Monash structures assessment conditions around two headline categories — 'AI and Generative AI tools may be used within educator's guidelines' vs 'Evidence of unassisted human knowledge and skill is required' — communicated to students via 'AI Statements' in Moodle or assessment instructions, which are described as the primary communication mechanism.",
+        "quote": "When the Chief Examiners indicate that AI use is allowed, then AI must be used responsibly, be clearly documented and appropriately acknowledged. See how to use AI Statements as the primary ways that educators communicate the requirements for AI usage in accordance with current Monash procedures.",
+        "importance": "central"
+      },
+      {
+        "claim": "Student declaration is mandatory and enforced through the Student Academic Integrity Procedure: two distinct breach triggers are defined — using AI when the Chief Examiner prohibited it, and failing to appropriately acknowledge AI use in submitted work (including false declarations).",
+        "quote": "suspicions and investigations of breach of assessment conditions involving AI use may be triggered by one of two key conditions. 1. When a student uses generative artificial intelligence tools when the Chief Examiner has specified in the assessment documentation in the learning management system that it cannot be used... 2. When a student fails to appropriately acknowledge the use of generative artificial intelligence tools in the creation of work submitted for assessment.",
+        "importance": "central"
+      },
+      {
+        "claim": "Monash explicitly bans AI detection tools for academic-integrity enforcement — no detector is approved and detector output cannot be used as evidence in a breach report — and instead promotes 'visible evidence of learning' verification strategies: direct observation, verbal explanations (interviews/viva), drafts and process documentation, sampling work over time, educator collaboration, environmental controls (supervised settings, lockdown browsers), and analog-only tasks.",
+        "quote": "no AI detection tools have been approved by eSolutions or by the University Data Protection and Privacy Office, and absolutely cannot be used as evidence if reporting a student for suspected breach of the conditions of assessment... The following strategies help enhance the visibility of student learning. Direct observations... Verbal explanations (interviews, presentations, peer learning, etc.)... Indirect observation through drafts & process documentation... Seeing a developmental arc through sampling over time... Environmental controls... Analog only activities",
+        "importance": "central"
+      },
+      {
+        "claim": "Educator support includes a concrete redesign toolkit: a step-by-step protocol for testing whether current assessments can be completed by GenAI tools, a difficulty table ranking task formats from closed-answer questions (easiest for AI) to interview/viva voce (currently not replicable by AI in real time), example tasks requiring students to submit AI prompts with Track Changes showing their edits, and a programmatic assessment reform effort (the PAAIR project).",
+        "quote": "Allow students to use AI tools but require that they provide the prompt that they used and show via Track Changes (and comments) which changes they made to improve the output and why... Interview / viva voce Currently not possible for AI technologies to replicate in real time... These programmatic approaches and shifts that are underway as part of the Programmatic Assessment and AI Review (PAAIR) project.",
+        "importance": "supporting"
+      }
+    ]
+  },
+  {
+    "url": "https://arxiv.org/abs/2312.07086",
+    "sourceQuality": "primary",
+    "publishDate": "arXiv v1: 2023-12-12; v2: 2024-04-24 (published JUTLP 21(6), 2024); latest revision fetched from this arXiv record is the 2025 'Reimagining the AIAS' version, JUTLP 22(7), Online First 2025-09-27",
+    "claims": [
+      {
+        "claim": "The original AIAS (2023/2024) is a five-level scale: Level 1 'No AI', Level 2 'AI-Assisted Idea Generation and Structuring' (no AI content in final submission), Level 3 'AI-Assisted Editing' (AI improves clarity/quality but creates no new content; original work submitted in appendix), Level 4 'AI Task Completion, Human Evaluation' (AI completes specified elements, students critique it, AI content must be cited), and Level 5 'Full AI' (AI as co-pilot throughout, no need to specify AI-generated content).",
+        "quote": "1 NO AI The assessment is completed entirely without AI assistance... 2 AI-ASSISTED IDEA GENERATION AND STRUCTURING AI can be used in the assessment for brainstorming, creating structures, and generating ideas for improving work. No AI content is allowed in the final submission. 3 AI-ASSISTED EDITING... 4 AI TASK COMPLETION, HUMAN EVALUATION... 5 FULL AI AI should be used as a 'co-pilot' in order to meet the requirements of the assessment",
+        "importance": "central"
+      },
+      {
+        "claim": "The latest (2025) revised AIAS, published by Perkins, Roe & Furze in the Journal of University Teaching and Learning Practice 22(7), renames the five levels to: Level 1 'No AI', Level 2 'AI Planning', Level 3 'AI Collaboration', Level 4 'Full AI', and Level 5 'AI Exploration', and also replaces the original traffic-light (red-to-green) colour scheme with a neutral palette and a circular representation to signal that no level is inherently better than another.",
+        "quote": "Table 1 The AIAS in comparison to the two-lane model AI Assessment Scale Two-Lane Level 1 – No AI Lane 1 – Secure Assessments Level 2 – AI Planning Lane 2 – Open Assessments Level 3 – AI Collaboration Level 4 – Full AI Level 5 – AI Exploration",
+        "importance": "central"
+      },
+      {
+        "claim": "The revised AIAS explicitly positions itself as complementary to the University of Sydney two-lane model (Liu & Bridgeman), mapping AIAS Level 1 to Lane 1 (secure assessments) and Levels 2-5 to Lane 2 (open assessments), with the AIAS addressing assessment design and the two-lane model addressing assessment security.",
+        "quote": "the AIAS is complementary to the two-lane model since they speak to different aspects of assessment design (AIAS) and assessment security (two-lane)",
+        "importance": "central"
+      },
+      {
+        "claim": "In the revised AIAS, Level 1 (No AI) assessments must be conducted in supervised, controlled environments (e.g., handwritten in-person tasks, viva voce) where the absence of AI can be assured, rather than relying on honour systems or AI-detection tools for take-home work; unaided Level 1 assessments should be staged at key program points to maintain overall assessment validity.",
+        "quote": "Level 1 assessments should occur in supervised settings where the absence of AI can be assured, rather than relying on honour systems or detection tools for take-home work",
+        "importance": "central"
+      },
+      {
+        "claim": "The 2025 revision removed the original Level 3 requirement that students submit an appendix showing their pre-AI original work, on the grounds that current detection methods cannot reliably verify such submissions, shifting emphasis toward evaluative judgement rather than technology control — a direct design lesson for AI-use declaration/verification mechanisms.",
+        "quote": "we removed the previous Level 3 requirement for students to include an appendix showing their original work, acknowledging that the current detection methods cannot reliably verify such submissions",
+        "importance": "supporting"
+      }
+    ]
+  }
+]
